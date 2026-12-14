@@ -1,0 +1,107 @@
+<html lang="mn">
+<head>
+<title>Frozen - Үйл явдал</title>
+<style>
+.sec1 {
+    display: grid;
+    grid-template-areas:
+    "nav header"
+    "sidebar hero"
+    "sidebar cards"
+    "footer footer";
+    grid-template-columns: 1fr 3fr;
+    grid-template-rows: 80px 350px 300px 80px;
+    gap: 10px;
+    background-color: #F4F8FA;
+    padding: 5px;
+}
+.sec1 div.nav { grid-area: nav; background-color: #80B9A5; }
+.sec1 div.header { grid-area: header; background-color: #D99AA8; }
+.sec1 div.sidebar { grid-area: sidebar; background-color: #83B8D0; }
+.sec1 div.hero { grid-area: hero; background-color: #91BFA7; }
+.sec1 div.cards {
+    grid-area: cards;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    background-color: #F4F8FA;
+}
+.sec1 div.card { background-color: #E8CE79; color: #51451F; }
+.sec1 div.footer { grid-area: footer; background-color: #A995CC; }
+.sec1 div {
+    border-radius: 15px;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+a { color: white; margin: 4px; }
+
+@media (max-width:700px) {
+    .sec1 {
+        grid-template-areas:
+        "nav" "header" "hero" "sidebar" "cards" "footer";
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+    .sec1 div.cards { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<div class="sec1">
+
+<div class="nav">
+<h2>FROZEN</h2>
+<a href="index.html">Нүүр</a>
+<a href="roles(duruud).html">Дүрүүд</a>
+<a href="story(uil yvdal).html">Үйл явдал</a>
+<a href="trivia(sonirholtoi barimtuud).html">Баримтууд</a>
+</div>
+
+<div class="header">
+<h1>КИНОНЫ ҮЙЛ ЯВДАЛ</h1>
+</div>
+
+<div class="sidebar">
+<h2>Киноны мэдээлэл</h2>
+<p>Нэр: Frozen</p>
+<p>Он: 2013</p>
+<p>Хугацаа: 102 минут</p>
+<p>Улс: АНУ</p>
+<p>Найруулагч: Chris Buck, Jennifer Lee</p>
+</div>
+
+<div class="hero">
+<h1>Frozen киноны түүх</h1>
+<p>Эльза багаасаа мөс, цасыг удирдах онцгой шидийн хүчтэй байжээ.</p>
+<p>Гэвч тэр хүчээ хянахад хүндрэлтэй байсан тул өөрийн чадварыг бусдаас нуухыг хичээдэг.</p>
+<p>Нэгэн өдөр түүний хүч ил гарч, Аренделл улсыг мөнх өвөлд автуулна.</p>
+<p>Анна эгчийгээ хайхаар Кристофф, Олаф нартай хамт аялалд гардаг.</p>
+<p>Тэд олон бэрхшээлийг даван туулж, эгч дүүсийн хайр хамгийн хүчтэй гэдгийг ойлгоно.</p>
+</div>
+
+<div class="cards">
+<div class="card">
+<h2>Эхлэл</h2>
+<p>Эльза, Анна хоёрын бага нас болон мөсөн хүчний тухай.</p>
+</div>
+<div class="card">
+<h2>Аялал</h2>
+<p>Анна эгчийгээ хайхаар найзуудтайгаа замд гарна.</p>
+</div>
+<div class="card">
+<h2>Төгсгөл</h2>
+<p>Эгч дүүсийн хайр Аренделл улсыг аварна.</p>
+</div>
+</div>
+
+<div class="footer">
+<p>Frozen киноны үйл явдал</p>
+</div>
+</div>
+</body>
+</html>

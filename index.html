@@ -1,0 +1,140 @@
+<html lang="mn">
+<head>
+<title>Frozen - Нүүр хуудас</title>
+<style>
+.sec1 {
+    display: grid;
+    grid-template-areas:
+    "nav header"
+    "sidebar hero"
+    "sidebar cards"
+    "footer footer";
+    grid-template-columns: 1.3fr 3fr;
+    grid-template-rows: 80px 350px 300px 80px;
+    gap: 10px;
+    background-color: #F4F8FA;
+    padding: 5px;
+}
+.sec1 div.nav {
+     grid-area: nav; 
+    background-color: #80B9A5; 
+    min-width:0
+}
+.sec1 div.nav a{
+    white-space:nowrap;
+    font-size:14px;
+}
+.sec1 div.header {
+     grid-area: header; 
+    background-color: #D99AA8;
+ }
+.sec1 div.sidebar { 
+    grid-area: sidebar; 
+    background-color: #83B8D0;
+ }
+.sec1 div.hero {
+    grid-area: hero;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 16px;
+    background-color: #91BFA7;
+}
+.sec1 div.cards {
+    grid-area: cards;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    background-color: #F4F8FA;
+}
+.sec1 div.card { background-color: #E8CE79; color: #51451F; }
+.sec1 div.footer { grid-area: footer; background-color: #A995CC; }
+
+.sec1 div {
+    border-radius: 15px;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.sec1 div.hero img {
+    width: 100%;
+    height: 100%;
+    max-height: 310px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+a { color: white; margin: 4px; }
+
+@media (max-width: 700px) {
+    .sec1 {
+        grid-template-areas:
+        "nav" "header" "hero" "sidebar" "cards" "footer";
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+    .sec1 div.hero { grid-template-columns: 1fr; }
+    .sec1 div.hero img { height: 240px; }
+    .sec1 div.cards { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<div class="sec1">
+
+<div class="nav">
+<h2>FROZEN</h2>
+<a href="index.html">Нүүр</a>
+<a href="roles(duruud).html">Дүрүүд</a>
+<a href="story(uil yvdal).html">Үйл явдал</a>
+<a href="trivia(sonirholtoi barimtuud).html">Баримтууд</a>
+</div>
+
+<div class="header">
+<h1>МӨСӨН ГҮНЖ</h1>
+</div>
+
+<div class="sidebar">
+<h2>Киноны мэдээлэл</h2>
+<p>Нэр: Frozen</p>
+<p>Нээлт: 2013 он</p>
+<p>Улс: АНУ</p>
+<p>Студи: Disney</p>
+<p>Төрөл: Анимэйшн</p>
+<p>Хугацаа: 102 минут</p>
+</div>
+
+<div class="hero">
+<div>
+<h1>Frozen киноны тухай</h1>
+<p>Frozen бол 2013 онд Walt Disney Animation Studios-ийн бүтээсэн алдарт хүүхэлдэйн кино юм.</p>
+<p>Кинонд Аренделл хэмээх хаант улсад амьдардаг Эльза болон Анна хэмээх хоёр эгч дүүгийн тухай өгүүлдэг.</p>
+<p>Эльза мөс, цасыг удирдах онцгой хүчтэй бол Анна зоригтой, сайхан сэтгэлтэй гүнж юм.</p>
+<p>Энэ кино нь гэр бүлийн хайр, нөхөрлөл, зориг болон өөртөө итгэх итгэлийн үнэ цэнийг харуулдаг.</p>
+</div>
+<img src="https://th.bing.com/th/id/OIP.SkQbhhuLv8iAzg72b5keRwHaLH?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3">
+</div>
+
+<div class="cards">
+<div class="card">
+<h2>Эльза</h2>
+<p>Мөс, цасыг удирдах шидийн хүчтэй хатан хаан.</p>
+</div>
+<div class="card">
+<h2>Анна</h2>
+<p>Эгчдээ хайртай, зоригтой гүнж.</p>
+</div>
+<div class="card">
+<h2>Олаф</h2>
+<p>Зуны улиралд дуртай хөгжилтэй цасан хүн.</p>
+</div>
+</div>
+
+<div class="footer">
+<h2>FROZEN</h2>
+</div>
+</div>
+</body>
+</html>
